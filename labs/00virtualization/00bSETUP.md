@@ -93,6 +93,7 @@ Open both files in a text editor and confirm you can answer:
 > *"Never run what you haven't read."* You'll apply this to every lab in the course.
 
 ---
+```
 
 ## Step 5 - Build the VM with one command
 ## open a terminal or a powershell in the phisecal computer
