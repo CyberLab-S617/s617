@@ -93,10 +93,13 @@ Open both files in a text editor and confirm you can answer:
 > *"Never run what you haven't read."* You'll apply this to every lab in the course.
 
 ---
-```
 
 ## Step 5 - Build the VM with one command
 ## open a terminal or a powershell in the phisecal computer
+
+if git not installed on your device follow that link to install git "https://git-scm.com/install/"
+
+```
 cd ~/Desktop
 git clone https://github.com/CyberLab-S617/s617.git
 cd ~/Desktop/s617/labs/00virtualization
